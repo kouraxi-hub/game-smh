@@ -2069,11 +2069,18 @@
     })();
   </script>
 <style>
-  body {
-    padding-bottom: 64px !important;
+  html, body {
+    height: calc(100vh - 106px) !important;
+    height: calc(100dvh - 106px) !important;
+    min-height: 0 !important;
+    overflow: hidden !important;
+  }
+  #app, .app, .terminal, .game-container, main {
+    max-height: calc(100vh - 106px) !important;
+    max-height: calc(100dvh - 106px) !important;
   }
 </style>
-<div id="bottom-ad-bar" style="position: fixed; bottom: 0; left: 0; width: 100%; min-height: 54px; display: flex; justify-content: center; align-items: center; background: #060b12; border-top: 1px solid rgba(56, 189, 248, 0.25); z-index: 9999;">
+<div id="bottom-ad-bar" style="position: fixed; bottom: 0; left: 0; width: 100%; height: 104px; display: flex; justify-content: center; align-items: center; background: #060b12; border-top: 1px solid rgba(56, 189, 248, 0.25); z-index: 9999; overflow: hidden;">
   <!-- admax -->
   <script src="https://adm.shinobi.jp/s/088b910fe97c85fc06230cab5e45f867"></script>
   <!-- admax -->
