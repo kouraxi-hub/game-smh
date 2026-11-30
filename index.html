@@ -2076,11 +2076,23 @@
     overflow-y: auto !important;
     padding-bottom: 105px !important;
   }
+  /* X（Twitter）から開いたときは広告と下の余白を消して元の全画面に戻す */
+  body.x-inapp {
+    padding-bottom: 0 !important;
+  }
+  body.x-inapp #bottom-ad-bar {
+    display: none !important;
+  }
 </style>
 <div id="bottom-ad-bar" style="position: fixed; bottom: 0; left: 0; width: 100%; height: 56px; display: flex; justify-content: center; align-items: center; background: #060b12; border-top: 1px solid rgba(56, 189, 248, 0.25); z-index: 9999; overflow: hidden;">
   <!-- admax -->
   <script src="https://adm.shinobi.jp/s/088b910fe97c85fc06230cab5e45f867"></script>
   <!-- admax -->
 </div>
+<script>
+  if (/Twitter/i.test(navigator.userAgent)) {
+    document.body.classList.add('x-inapp');
+  }
+</script>
 </body>
 </html>
